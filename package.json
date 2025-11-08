@@ -1,0 +1,84 @@
+{
+  "name": "@weapp-tailwindcss/ui",
+  "type": "module",
+  "version": "0.0.0",
+  "description": "Atomic utility-first CSS component library for WeChat mini programs.",
+  "author": "ice breaker <1324318532@qq.com>",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sonofmagic/weapp-tailwindcss.git",
+    "directory": "packages-runtime/ui"
+  },
+  "bugs": {
+    "url": "https://github.com/sonofmagic/weapp-tailwindcss/issues"
+  },
+  "keywords": [],
+  "sideEffects": [
+    "./dist/index.css",
+    "./dist/index.wxss",
+    "./dist/index.tailwind3.css",
+    "./dist/index.tailwind3.wxss"
+  ],
+  "exports": {
+    ".": "./dist/index.css",
+    "./css": "./dist/index.css",
+    "./index.css": "./dist/index.css",
+    "./index.wxss": "./dist/index.wxss",
+    "./tailwind3.css": "./dist/index.tailwind3.css",
+    "./tailwind3.wxss": "./dist/index.tailwind3.wxss",
+    "./variants": {
+      "types": "./dist/variants.d.ts",
+      "import": "./dist/variants.js",
+      "require": "./dist/variants.cjs"
+    },
+    "./preset": {
+      "types": "./dist/preset.d.ts",
+      "import": "./dist/preset.js",
+      "require": "./dist/preset.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "build:watch": "vite build --watch",
+    "test": "vitest run",
+    "test:dev": "vitest",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "publishConfig": {
+    "exports": {
+      ".": "./dist/index.css",
+      "./css": "./dist/index.css",
+      "./index.css": "./dist/index.css",
+      "./index.wxss": "./dist/index.wxss",
+      "./tailwind3.css": "./dist/index.tailwind3.css",
+      "./tailwind3.wxss": "./dist/index.tailwind3.wxss",
+      "./variants": {
+        "types": "./dist/variants.d.ts",
+        "import": "./dist/variants.js",
+        "require": "./dist/variants.cjs"
+      },
+      "./preset": {
+        "types": "./dist/preset.d.ts",
+        "import": "./dist/preset.js",
+        "require": "./dist/preset.cjs"
+      }
+    },
+    "main": "./dist/index.css"
+  },
+  "dependencies": {
+    "tailwind-merge": "catalog:tailwindMerge",
+    "tailwind-variants": "^3.1.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "catalog:tailwindcss4",
+    "tailwindcss": "catalog:tailwindcss4",
+    "typescript": "catalog:typescript59",
+    "vite": "^7.2.0",
+    "vite-plugin-dts": "^4.5.4"
+  }
+}
