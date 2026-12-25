@@ -9,10 +9,10 @@
   "homepage": "https://tw.weapp.dev/docs/community/packages-runtime",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/weapp-tailwindcss/weapp-tailwindcss-ui.git"
+    "url": "git+https://github.com/weapp-tailwindcss/ui.git"
   },
   "bugs": {
-    "url": "https://github.com/weapp-tailwindcss/weapp-tailwindcss-ui/issues"
+    "url": "https://github.com/weapp-tailwindcss/ui/issues"
   },
   "keywords": [
     "tailwindcss",

@@ -7,7 +7,7 @@
 ## 目录结构
 
 ```
-weapp-tailwindcss-ui/
+ui/
 ├── src/
 │   ├── components/              # 组件源码目录
 │   │   ├── core/                # 核心基础组件
@@ -248,5 +248,5 @@ ISC
 
 ## 联系方式
 
-- 仓库: https://github.com/weapp-tailwindcss/weapp-tailwindcss-ui
-- 问题反馈: https://github.com/weapp-tailwindcss/weapp-tailwindcss-ui/issues
+- 仓库: https://github.com/weapp-tailwindcss/ui
+- 问题反馈: https://github.com/weapp-tailwindcss/ui/issues

@@ -9,7 +9,7 @@
 ### 启动 Storybook 开发服务器
 
 ```bash
-cd weapp-tailwindcss-ui
+cd ui
 pnpm storybook
 ```
 
