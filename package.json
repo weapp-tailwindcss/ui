@@ -1,18 +1,18 @@
 {
   "name": "@weapp-tailwindcss/ui",
   "type": "module",
-  "version": "0.0.25",
+  "packageManager": "pnpm@12.30.1",
+  "version": "0.0.26",
   "description": "Cross-platform utility-first UI components for Tailwind CSS. 面向跨端 Tailwind CSS 的 utility-first UI 组件库。",
   "author": "ice breaker <1324318532@qq.com>",
   "license": "ISC",
   "homepage": "https://tw.weapp.dev/docs/community/packages-runtime",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/weapp-tailwindcss/weapp-tailwindcss.git",
-    "directory": "packages-runtime/ui"
+    "url": "git+https://github.com/weapp-tailwindcss/weapp-tailwindcss-ui.git"
   },
   "bugs": {
-    "url": "https://github.com/weapp-tailwindcss/weapp-tailwindcss/issues"
+    "url": "https://github.com/weapp-tailwindcss/weapp-tailwindcss-ui/issues"
   },
   "keywords": [
     "tailwindcss",
@@ -114,9 +114,14 @@
     "gen:component": "tsx scripts/generate-component.ts",
     "storybook": "storybook dev -p 6006",
     "storybook:build": "storybook build",
-    "storybook:test": "test-storybook"
+    "storybook:test": "test-storybook",
+    "repo:check": "repoctl check",
+    "release:prepare": "repoctl release plan",
+    "release:publish": "repoctl release stable publish"
   },
   "publishConfig": {
+    "access": "public",
+    "provenance": true,
     "exports": {
       ".": "./dist/index.css",
       "./css": "./dist/index.css",
@@ -206,23 +211,34 @@
     }
   },
   "dependencies": {
-    "@weapp-tailwindcss/merge": "workspace:*",
-    "@weapp-tailwindcss/variants": "workspace:*",
-    "tailwind-variants": "catalog:runtimeVariants"
+    "@weapp-tailwindcss/merge": "^2.2.7",
+    "@weapp-tailwindcss/variants": "^0.3.2",
+    "tailwind-variants": "4.2.0"
   },
   "devDependencies": {
-    "@storybook/addon-a11y": "catalog:storybook",
-    "@storybook/addon-docs": "catalog:storybook",
-    "@storybook/react": "catalog:storybook",
-    "@storybook/react-vite": "catalog:storybook",
+    "@icebreakers/eslint-config": "^8.0.26",
+    "@storybook/addon-a11y": "^11.1.0",
+    "@storybook/addon-docs": "^11.1.0",
+    "@storybook/react": "^11.1.0",
+    "@storybook/react-vite": "^11.1.0",
     "@types/react": "^18.3.31",
     "@types/react-dom": "^18.3.7",
-    "react": "catalog:react18",
-    "react-dom": "catalog:react18",
-    "storybook": "catalog:storybook",
-    "tailwindcss": "catalog:tailwindcss4",
-    "typescript": "catalog:typescript59",
-    "vite": "catalog:vite724",
-    "weapp-tailwindcss": "workspace:*"
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.17.0",
+    "jsdom": "^29.1.1",
+    "lefthook": "2.3.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "repoctl": "^6.7.3",
+    "storybook": "^11.1.0",
+    "tsd": "^0.33.0",
+    "tsdown": "0.23.12",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3",
+    "vite": "^7.3.8",
+    "vitest": "~5.1.2",
+    "weapp-tailwindcss": "^5.8.3"
   }
 }

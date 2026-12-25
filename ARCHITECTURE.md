@@ -1,8 +1,8 @@
-# packages-runtime/ui 架构设计文档
+# @weapp-tailwindcss/ui 架构设计文档
 
 ## 目标定位
 
-将 `packages-runtime/ui` 打造为**跨端 shadcn/ui**，提供统一的组件 API，自动适配三个主流小程序框架：
+将 `@weapp-tailwindcss/ui` 打造为**跨端 shadcn/ui**，提供统一的组件 API，自动适配三个主流小程序框架：
 - **Native** - 微信小程序原生
 - **Taro** - 多端开发框架 (React)
 - **uni-app** - 跨端开发框架 (Vue)

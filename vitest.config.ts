@@ -1,5 +1,5 @@
 import { defineConfig } from 'vitest/config'
-import { workspaceMaxWorkers } from '../../scripts/testing/vitest-workers.mjs'
+import { workspaceMaxWorkers } from './scripts/vitest-workers.mjs'
 
 export default defineConfig({
   test: {

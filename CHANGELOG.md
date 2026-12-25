@@ -1,5 +1,11 @@
 # @weapp-tailwindcss/ui
 
+## 0.0.26
+
+### Patch Changes
+
+- 迁移到独立仓库，保留组件、hooks、utils、adapters、preset、variants 以及 CSS/WXSS 入口，并将构建、测试和发布配置改为独立安装。
+
 ## 0.0.25
 
 ### Patch Changes

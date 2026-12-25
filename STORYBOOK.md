@@ -2,14 +2,14 @@
 
 ## 概述
 
-已成功在 `packages-runtime/ui` 中集成 Storybook 8.x，用于展示和测试 UI 组件库的所有组件。
+已成功在 `@weapp-tailwindcss/ui` 中集成 Storybook，用于展示和测试 UI 组件库的所有组件。
 
 ## 快速开始
 
 ### 启动 Storybook 开发服务器
 
 ```bash
-cd packages-runtime/ui
+cd weapp-tailwindcss-ui
 pnpm storybook
 ```
 

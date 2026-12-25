@@ -25,7 +25,7 @@
 ## 项目结构
 
 ```
-packages-runtime/ui/
+weapp-tailwindcss-ui/
 ├── src/
 │   ├── components/           # 组件源码
 │   │   ├── core/            # ✅ Button (已实现)

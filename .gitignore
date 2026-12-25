@@ -1,2 +1,4 @@
 types
 storybook-static
+dist/
+node_modules/
